@@ -1,0 +1,103 @@
+# =========================
+# .NET / C# (SDK-style)
+# =========================
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# MSBuild / build artifacts
+*.dll
+*.exe
+*.pdb
+*.cache
+*.nupkg
+*.snupkg
+*.nuspec
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+
+# Test results / coverage
+TestResults/
+coverage/
+coverage.*.xml
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet local artifacts (optional, keep packages.lock.json if you use it)
+.nuget/
+**/packages/
+# If you use NuGet lock files, DO commit packages.lock.json:
+# (so we do NOT ignore it)
+
+# =========================
+# Avalonia
+# =========================
+# Avalonia XAML / design-time caches
+**/.avalonia/
+**/.cache/
+**/.xamlcache/
+
+# =========================
+# Rider / JetBrains
+# =========================
+.idea/
+*.sln.iml
+
+# =========================
+# VS Code (optional)
+# =========================
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# =========================
+# Neovim / local editor stuff
+# =========================
+*.swp
+*.swo
+*.swn
+*~
+Session.vim
+.nvimlog
+.nvim/
+
+# =========================
+# OS / macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+
+# =========================
+# Misc
+# =========================
+*.tmp
+*.bak
+*.old
+
+# =========================
+# If you use Direnv
+# =========================
+.envrc
+.direnv/
+
+# =========================
+# If you use dotnet tools local manifests
+# =========================
+# Usually you DO want to commit these:
+# .config/dotnet-tools.json
